@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Meu Site</title>
+
+<style>
+body{
+    font-family:Arial;
+    text-align:center;
+    background:#f5f5f5;
+}
+
+img{
+    width:250px;
+    border-radius:15px;
+    margin:10px;
+    transition:0.3s;
+}
+
+img:hover{
+    transform:scale(1.1);
+}
+</style>
+
+</head>
+<body>
+
+<h1>Minha Galeria</h1>
+
+<img
+src="foto1.jpg"
+onmouseover="this.src='foto1-hover.jpg'"
+onmouseout="this.src='foto1.jpg'">
+
+</body>
+</html>
